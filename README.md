@@ -1,70 +1,41 @@
 # AI Design Toolkit 🎨
 
-Free and open-source resources for AI designers, digital creators, and visual artists.
+**Free, reusable resources for digital creators and designers.**
 
-## 🚀 About This Project
+AI Design Toolkit is a community-driven collection of practical creative resources: original AI prompts, design brief templates, production checklists, and AI workflow guides.
 
-AI Design Toolkit is a community-driven project that aims to make AI-powered creative workflows easier and more accessible.
+## Who is this for?
+- Graphic and brand designers
+- Social media and advertising creatives
+- AI image creators and digital artists
+- Photographers and product marketers
+- Video creators and content teams
 
-The goal is to provide practical resources for designers who want to improve their creative workflow using AI tools.
+## What's inside?
+| Folder | What's included |
+|---|---|
+| `AI-Prompts/` | Original prompts with variables, negative prompts, and usage notes |
+| `ComfyUI-Workflows/` | Workflow JSON files and setup notes (contributions welcome) |
+| `Photoshop-Resources/` | Practical Photoshop guides and resources |
+| `Creative-Templates/` | Reusable creative briefs and production checklists |
+| `Guides/` | Practical guidance for adapting prompts and reviewing outputs |
 
-## ✨ Features
+## Quick start
+1. Open a resource folder.
+2. Choose a prompt or template that fits your task.
+3. Replace the `[BRACKETED VARIABLES]` with your project details.
+4. Generate or create a first draft.
+5. Review the result for accuracy, brand fit, accessibility, and licensing requirements.
 
-- ComfyUI Workflows
-- AI Image Generation Prompts
-- Photoshop Resources and Tips
-- AI Design Tutorials
-- Beginner-Friendly Documentation
+## Resource quality notes
+- Prompts in this repository are original starting points, not guaranteed outputs.
+- Results vary by model, settings, reference images, and platform.
+- Always review generated text, logos, hands, product details, and factual claims.
+- Do not upload private, confidential, or unlicensed reference material to third-party tools.
+- Check each AI platform's current terms before using outputs commercially.
 
-## 📂 Project Structure
+## Contributing
+Contributions are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before submitting a pull request.
 
-```text
-ai-design-toolkit/
-├── ComfyUI-Workflows/
-├── AI-Prompts/
-├── Photoshop-Resources/
-├── Tutorials/
-├── README.md
-└── LICENSE
-```
-
-## 🎯 Project Goals
-
-1. Share useful AI design resources.
-2. Help beginners learn AI-powered design.
-3. Publish reusable creative workflows.
-4. Encourage open-source collaboration.
-5. Build a helpful community for digital creators.
-
-## 🖥️ Target Audience
-
-- Graphic Designers
-- AI Artists
-- Digital Creators
-- Photoshop Users
-- ComfyUI Beginners
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-You can contribute by:
-- Sharing useful AI prompts.
-- Submitting ComfyUI workflows.
-- Improving documentation.
-- Reporting bugs.
-- Suggesting new features.
-
-Please submit a Pull Request with a clear description of your contribution.
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
-## ⭐ Support
-
-If you find this project useful, consider giving it a star on GitHub.
-
----
-
-**Made for the creative community ❤️**
+## License
+Unless a resource says otherwise, the original text and templates in this repository are provided under the MIT License. Third-party assets, fonts, models, and software are not included and retain their own licenses.

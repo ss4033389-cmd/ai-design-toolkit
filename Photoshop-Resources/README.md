@@ -1,23 +1,12 @@
 # Photoshop Resources
 
-A collection of helpful resources, techniques, and tutorials for Photoshop users.
+This folder is for practical, original Photoshop guides, checklists, and reusable resources.
 
-## Topics
+## Planned resource types
+- Non-destructive editing checklists
+- Retouching and masking guides
+- Color and export workflows
+- Typography and layout tips
+- AI-assisted Photoshop workflow notes
 
-- Photoshop Tips and Tricks
-- Photo Manipulation
-- Background Removal
-- Image Retouching
-- Color Grading
-- Typography and Text Effects
-- AI-Powered Photoshop Features
-
-## Beginner Resources
-
-Learn essential Photoshop techniques through practical examples.
-
-## Contributions
-
-Share original tutorials, useful resources, and tips.
-
-Please make sure all submitted resources are properly documented.
+Only include assets you created or have permission to redistribute. Do not upload paid brushes, fonts, plugins, stock images, or client-confidential files.
