@@ -1,0 +1,5 @@
+Cinematic text-to-video test prompt
+
+A small red paper boat floats slowly along a quiet rainwater stream in a city park after a summer shower. The camera tracks smoothly beside the boat at water level. Tiny ripples move outward as raindrops fall from nearby leaves. Soft late-afternoon light reflects naturally on the water, gentle breeze moves the leaves, realistic physical motion, coherent scene continuity, subtle cinematic depth of field, natural colors, steady camera movement. No cuts, no sudden camera shake, no added text, no logos.
+
+Before generation, change the subject, action, environment, camera movement, lighting, and style to match your project. Review the result for temporal consistency and unintended objects.
