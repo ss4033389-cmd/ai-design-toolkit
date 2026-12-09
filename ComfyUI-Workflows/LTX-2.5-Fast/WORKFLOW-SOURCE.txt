@@ -1,0 +1,8 @@
+Workflow source and attribution
+
+Official maintainer: Lightricks
+Repository: https://github.com/Lightricks/ComfyUI-LTXVideo
+Workflow: example_workflows/2.5/LTX-2.5_T2V_I2V_Single_Stage_Distilled.json
+Direct raw file: https://github.com/Lightricks/ComfyUI-LTXVideo/raw/refs/heads/master/example_workflows/2.5/LTX-2.5_T2V_I2V_Single_Stage_Distilled.json
+
+This workflow is not authored by AI Design Toolkit. Preserve the upstream attribution and licence when redistributing the JSON. LTX-2.5 model weights have separate licensing terms.
